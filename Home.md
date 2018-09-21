@@ -1,4 +1,5 @@
 # Welcome to the 376GameDev wiki!
-
+## Document:
+* [google doc](https://docs.google.com/document/d/1seLUAZ7Kwy8HPQvQpTCJoLHSTLUgZckqQKdpgKXLlwE/edit?usp=sharing)
 ## Meetings:
-* [September 20, 2018]()
+* [September 20, 2018](https://github.com/Ricklig/376GameDev/wiki/Meetings#meeting-1-september-20-2018)
