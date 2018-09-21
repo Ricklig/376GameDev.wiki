@@ -1,4 +1,4 @@
-## Meeting #1: September 20, 2018
+## Meeting # 1: September 20, 2018
 * Duration: 1 hour
 * Median: in person
 
@@ -18,4 +18,4 @@
 
 -----
 
-## Meeting #2: 
+## Meeting # 2: 
