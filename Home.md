@@ -5,4 +5,4 @@
 ## Mechanic Analysis Diagram:
 
 ## Meetings:
-* All Meetings
+* [All Meetings](https://github.com/Ricklig/376GameDev/wiki/Meetings)
