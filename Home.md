@@ -5,4 +5,4 @@
 ## Mechanic Analysis Diagram:
 
 ## Meetings:
-* [Meeting # 1:](https://github.com/Ricklig/376GameDev/wiki/Meetings#meeting-1-september-20-2018) (September 20, 2018)
+* All Meetings
