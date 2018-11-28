@@ -1,4 +1,5 @@
 **All In-Person meetings were done during the break between Lab and Class**
+
 **All online discussions are done on slack** 
 
 ## Meeting # 1: September 20, 2018
