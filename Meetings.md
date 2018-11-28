@@ -75,34 +75,76 @@ _(In person :: 90 min.)_
 * Discussion on how the map should spawn -> Players will complete the level and a new map will spawn
 * Discussion on the network and its implementation 
 * Postpone player combat
+* Reflection on critiques and what to improve
+1. Character recognition 
+2. Changing name from Dark Dungeon to Animal Dungeon to match the theme of the art style
+3. 
 * Goal for next week
 1. Complete items
 2. Enemy and boss spawn manager
-3. Polish game and map manager
-
+3. More Maps
+4. Polish map manager
 -----
 
 ## Meeting # 7: November 1, 2018 
 _(In person :: 90 min.)_
+
+* Discussion and preparation on the Progress Presentation
+* Testing the demo together 
+* Discussion on more design for enemies and bosses
+* Goal for next week
+1. Polish game manager
+2. Start looking for sounds
 
 -----
 
 ## Meeting # 8: November 8, 2018 
 _(In person :: 90 min.)_
 
+* Discussion on how the players obtain a weapon -> a chest is spawn each time a boss is defeated, it will contain a random weapon
+* Discussion on what is completed and what to do next
+* Reflection on critiques and what to improve
+1. Weapons variety
+2. Weapons duration time
+3. More Plot driven
+* Goal for next week
+1. Title screen
+2. More Enemies (2)
+3. Spawning and transaction for enemies/bosses and maps
+4. Network tuning
 -----
 
 ## Meeting # 9: November 15, 2018 
 _(In person :: 90 min.)_
 
+* Discussion on what needs to be done to complete the project on time
+* Created google spreadsheet with tasks and its priority 
+* Listing missing animations and sounds
+* Reflection on Game testing
+1. Need more animation feedback
+* Goal for next week
+1. Weapons tuning
+2. Add sounds
+3. Combat system
+4. More bosses
 -----
 
 ## Meeting # 10: November 22, 2018 
 _(In person :: 90 min.)_
 
+* Discussion on the death system and the crystal system -> Each player can collect a crystal from killing enemies, 5 crystals are traded to revive
+* Each members will game test and any bugs will be reported on the google spreadsheet
+* Reviewing over the remaining tasks and assigning them 
+*Goal for next week
+1. Reward system
+2. Death system
+3. More animations
+4. Game testing
 -----
 
 ## Meeting # 11: November 29, 2018 
 _(In person :: 90 min.)_
 
+* Last meeting and prepare for the final presentation 
+* Demo testing
 
